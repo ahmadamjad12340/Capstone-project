@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- <link rel="stylesheet" href="output.css"> -->
+</head>
+<body>
+  <div class="relative w-[100vw] h-[100vh]">
+                                                <!-- bg-img -->
+    <div class="absolute inset-0 bg-[url('assets/bg-img-main.jpg')] bg-cover bg-no-repeat opacity-30 z-0"></div>
+    
+    <div class="relative z-10">
+                                                <!-- nav-bar   -->
+        
+        <nav class="flex px-10 lg:px-25 py-5 justify-between">
+                
+                                                <!-- logo-img -->
+            <a href="#" class="logo">
+                <img class="w-[80px]" src="assets/logo.png" alt="logo">
+            </a>
+                                                <!-- Menu Button -->
+            <a id="menu-btn" href="#" class="md:hidden">
+                <img class="h-[30px] w-[30px]" src="assets/icons8-menu-50.png" alt="menu">
+            </a>
+
+                                                <!-- Mobile Menu- pop up -->
+            <div id="mobile-menu" class="hidden fixed inset-0 bg-black bg-opacity-90 flex flex-col items-center justify-center z-50">
+                <button id="close-btn" class="text-white text-3xl absolute top-5 right-5">&times;</button>
+                <a href="#" class="text-white text-xl my-4">Portfolio</a>
+                <a href="#" class="text-white text-xl my-4">About</a>
+                <a href="#" class="text-white text-xl my-4">Contact</a>
+            </div>
+
+                                                <!-- nav menu for lg screen -->
+            <div class="hidden md:flex">
+                <ul class="flex gap-x-10">
+                    <li><a href="#" class="text-gray-700 font-semibold hover:font-bold">Portfolio</a></li>
+                    <li><a href="#" class="text-gray-700 font-semibold hover:font-bold">About</a></li>
+                    <li><a href="#" class="text-gray-700 font-semibold hover:font-bold">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+
+                                                <!-- main pag-1  -->
+    <main>
+      <section class="hero-article   
+                     lg:pl-30 
+                     md:pl-10" >
+        <div class=" pt-25 pl-10 ">
+            <h1 class="text-2xl text-[#0004eb] font-bold
+                       md:text-3xl 
+                       lg:text-5xl ">"Hello! Sharing World"</h1>
+
+            <h1 class="text-3xl text-[#0004eb]  font-extrabold  mb-4
+                       md:text-5xl
+                       lg:text-6xl ">Where Local Beats <br>SoundWave Fest <br>2025</h1>
+        </div>
+        <div class="mx-5 my-3 ">
+        <p class="text-lg  border-4 border-amber-50  w-[80vw]   p-3
+                  md:text-xl 
+                  md:w-[60vw]
+                  lg:w-[40vw]">Join us for an unforgettable weekend of local talent, energy, and rhythm. Let's celebrate the beat!
+        </p>
+        <p class="text-2xl mt-2 text-gray-800 font-extrabold
+                 md:text-4xl
+                 lg:text-5xl">2025.10.15(Thu) ~ 16(Fri)</p>
+        <p class="text-lg mt-2 font-medium  text-gray-800 
+                 md:text-2xl
+                 lg:text-3xl">@Allama Iqbal greater Park Lahore</p>
+        </div>
+
+        </section>
+    </div>
+  </div>
+
+                                                  <!-- second page -->
+
+    <section class="px-6 py-20 bg-[#0D0D2B] text-white">
+    <h2 class="text-3xl font-bold text-center mb-8">Main Program</h2>
+
+    <div class="grid gap-6 md:grid-cols-2 max-w-4xl mx-auto
+                    xl:grid-cols-5 xl:max-w-screen-xl xl:px-20">
+        <div class="border border-white/10 p-4 rounded-xl bg-white/5 flex items-center gap-4 
+                xl:flex-col xl:justify-center xl:text-center  xl:h-[220px] xl:w-220px ">
+            <img src="assets/icons/mic.png" alt="icon-1" class="icon  w-[50px] h-[50px]">
+            <div>
+            <h3 class="text-xl font-semibold text-[#0004eb] ">4:00 PM — Sofia Rae</h3>
+            <p>Acoustic Stage | Soft pop melodies to open the evening.</p>
+            </div>
+        </div>
+        <div class="border border-white/10 p-4 rounded-xl bg-white/5 flex items-center gap-4 
+        xl:flex-col xl:justify-center xl:text-center  xl:h-[220px] xl:w-220px ">
+            <img src="assets/icons/head-phones.png" alt="icon-1" class="icon  w-[50px] h-[50px]">
+            <div>
+            <h3 class="text-xl font-semibold  text-[#0004eb] ">5:30 PM — DJ Lina</h3>
+            <p>Dance Dome | High-energy EDM & remixes.</p>
+            </div>
+        </div>
+        <div class="border border-white/10 p-4 rounded-xl bg-white/5 flex items-center gap-4 
+        xl:flex-col xl:justify-center xl:text-center xl:h-[220px] xl:w-220px ">
+            <img src="assets/icons/drum.png" alt="icon-1" class="icon  w-[50px] h-[50px]">
+            <div>
+            <h3 class="text-xl font-semibold text-[#0004eb] ">7:00 PM — Rhythm Roots</h3>
+            <p>Main Stage | Afro-fusion beats with live drums.</p>
+            </div>
+        </div>
+        <div class="border border-white/10 p-4 rounded-xl bg-white/5 flex items-center gap-4
+        xl:flex-col xl:justify-center xl:text-center xl:h-[220px] xl:w-220px ">
+            <img src="assets/icons/guitar.png" alt="icon-1" class="icon  w-[50px] h-[50px]">
+            <div>
+            <h3 class="text-xl font-semibold text-[#0004eb] ">8:30 PM — Echo Vibe</h3>
+            <p>Main Stage | Indie rock with local flavor.</p>
+            </div>
+        </div>
+        
+        <div class="border border-white/10 p-4 rounded-xl bg-white/5 flex items-center gap-4 
+        xl:flex-col xl:justify-center xl:text-center xl:h-[220px] xl:w-220px ">
+            <img src="assets/icons/fire-works.png" alt="icon-1" class="icon  w-[50px] h-[50px]">
+            <div>
+            <h3 class="text-xl font-semibold text-[#0004eb] ">11:30 PM — Fireworks Show</h3>
+            <p>Sky Garden | Lights, music, and celebration finale.</p>
+            </div>
+        </div>
+    </div>
+    <div class="text-center items-center mt-20">
+        <button class="bg-[#0004eb] hover:bg-[#6600ebc0] text-white font-semibold px-6 py-3 rounded-xl shadow-lg transition-all duration-300">
+        Join Fest 2025
+        </button>
+    </div>
+    
+
+
+    </section>
+
+                                            <!-- featured speeaker page -->
+<!-- <section class="   py-16 px-6">
+  <h2 class="text-3xl font-bold text-center mb-10">Featured Singers</h2>
+  
+  <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3 max-w-screen-xl mx-auto">
+    <div class="bg-white/5 p-4 rounded-xl text-center">
+      <img src="assets/singers/sofia.jpg" alt="Sofia Rae" class="w-[150px] h-[150px] mx-auto rounded-full object-cover mb-4">
+      <h3 class="text-xl font-semibold">Sofia Rae</h3>
+      <p class="text-sm text-gray-300">Acoustic Pop</p>
+      <p class="mt-2 text-sm">Known for her soulful voice and intimate live sets.</p>
+    </div>
+    
+  </div>
+</section> -->
+
+
+
+
+  </main>
+</body>
+
+
+
+<script>
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const closeBtn = document.getElementById('close-btn');
+
+  menuBtn.addEventListener('click', (e) => {
+    e.preventDefault();
+    mobileMenu.classList.remove('hidden');
+  });
+
+  closeBtn.addEventListener('click', () => {
+    mobileMenu.classList.add('hidden');
+  });
+</script>
+
